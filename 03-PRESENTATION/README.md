@@ -1,0 +1,30 @@
+[Home](../Readme.md) > **03-PRESENTATION**
+
+# 03-PRESENTATION — AMTRON Tech City Pilot & Smart Drainage Deck
+
+This directory contains the stakeholder presentation outline and supporting pilot specification tailored for **AMTRON / Tech City (Azara, Guwahati)** leadership and the **Digital Design & 3D Printing Center of Excellence (3DPCOE)**.
+
+## Documents in This Folder
+
+| Document | Purpose |
+|---|---|
+| [presentation_outline.md](./presentation_outline.md) | **14-slide Marp-ready Markdown deck** covering all 6 core topics (`01` Problem through `06` Expected Outcomes), plain-language technical explanations, lean pilot pricing, speaker notes, and Q&A backup slides. |
+| [pilot_bom_and_architecture.md](./pilot_bom_and_architecture.md) | Itemized **Pilot Bill of Materials (BOM)** (Tier 1 Controlled Simulation ₹45k–₹65k & Tier 2 Campus Pilot ₹1.45L–₹2.15L), Tech City Azara setup diagram, pump relay logic, and 3D Lab PETG/ASA enclosure & mounting specs. |
+
+## How to Render / Export Slides (Marp)
+
+`presentation_outline.md` uses standard `---` slide separators compatible with **Marp** (`@marp-team/marp-cli`) and VS Code *Marp for VS Code*:
+
+```bash
+# Export to PDF or PowerPoint (.pptx)
+npx @marp-team/marp-cli 03-PRESENTATION/presentation_outline.md --pdf --allow-local-files
+npx @marp-team/marp-cli 03-PRESENTATION/presentation_outline.md --pptx --allow-local-files
+```
+
+## Related Project Context
+- [01-SUMMARY/proposal-20261215-205429.md](../01-SUMMARY/proposal-20261215-205429.md) — Detailed Two-Pillar Proposal (Low-Cost Drain Sensor Mesh + GMC Drainage Asset Digital Twin).
+- [02-RESEARCH&STUDY/case_study/notes/idea08-case06-nesac-nerdrr-asdma-guwahati-sentinel1-sar-report-2025.md](../02-RESEARCH&STUDY/case_study/notes/idea08-case06-nesac-nerdrr-asdma-guwahati-sentinel1-sar-report-2025.md) — Official NER-DRR / NESAC May 2025 Guwahati & Azara SAR flood mapping report.
+- [02-RESEARCH&STUDY/case_study/notes/idea12-case06-asdma-guwahati-city-disaster-management-plan-and-flood-reports.md](../02-RESEARCH&STUDY/case_study/notes/idea12-case06-asdma-guwahati-city-disaster-management-plan-and-flood-reports.md) — Official ASDMA Guwahati City Disaster Management Plan & DRIMS reports.
+
+---
+[Home](../Readme.md) > **03-PRESENTATION**

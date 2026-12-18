@@ -30,16 +30,20 @@ ghy_flash_flood_rescue/
 │   ├── existing_solution.md                    # 10 authority-run urban/regional flood systems
 │   ├── proposal-20261215-202050.md             # 10 ideas, cost/ROI/complexity matrix & roadmap
 │   └── proposal-20261215-205429.md             # Zoomed-in 2-pillar sensor mesh + GMC asset twin proposal
-└── 02-RESEARCH&STUDY/
-    ├── README.md                               # Research & Case Study hub
-    ├── research/
-    │   ├── README.md                           # Index of 60 research papers
-    │   ├── idea-01-*.md .. idea-12-*.md        # Per-idea research syntheses (12 files)
-    │   └── notes/                              # Individual paper notes (60 .md files)
-    └── case_study/
-        ├── README.md                           # Index of 62 case studies (incl. ASDMA reports)
-        ├── idea-01-*.md .. idea-12-*.md        # Per-idea case study syntheses (12 files)
-        └── notes/                              # Individual case study notes (62 .md files)
+├── 02-RESEARCH&STUDY/
+│   ├── README.md                               # Research & Case Study hub
+│   ├── research/
+│   │   ├── README.md                           # Index of 60 research papers
+│   │   ├── idea-01-*.md .. idea-12-*.md        # Per-idea research syntheses (12 files)
+│   │   └── notes/                              # Individual paper notes (60 .md files)
+│   └── case_study/
+│       ├── README.md                           # Index of 62 case studies (incl. ASDMA reports)
+│       ├── idea-01-*.md .. idea-12-*.md        # Per-idea case study syntheses (12 files)
+│       └── notes/                              # Individual case study notes (62 .md files)
+└── 03-PRESENTATION/
+    ├── README.md                               # Presentation hub & Marp export guide
+    ├── presentation_outline.md                 # 14-slide AMTRON Tech City Azara pitch (Marp-ready)
+    └── pilot_bom_and_architecture.md           # Lean pilot BOM, 3D Lab specs & pump logic
 ```
 
 ---
@@ -57,6 +61,11 @@ ghy_flash_flood_rescue/
 - [Research & Case Studies Hub](./02-RESEARCH&STUDY/README.md)
 - [Research Index (60 Papers + Notes)](./02-RESEARCH&STUDY/research/README.md)
 - [Case Studies Index (62 Deployments & ASDMA Reports)](./02-RESEARCH&STUDY/case_study/README.md)
+
+### `03-PRESENTATION`
+- [Presentation Hub & Export Guide](./03-PRESENTATION/README.md)
+- [AMTRON Tech City Pilot Deck Outline (Marp-Ready)](./03-PRESENTATION/presentation_outline.md)
+- [Pilot BOM, 3D Lab Specs & Controlled Setup](./03-PRESENTATION/pilot_bom_and_architecture.md)
 
 ---
 
