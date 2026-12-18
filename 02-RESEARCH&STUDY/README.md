@@ -2,14 +2,14 @@
 
 # 02-RESEARCH&STUDY — Research Literature & Case Studies
 
-This directory houses the complete evidence base backing the 12 flash-flood solution tracks for Guwahati: **60 peer-reviewed/open-access research paper notes** and **60 real-world city & technical case study notes**.
+This directory houses the complete evidence base backing the 12 flash-flood solution tracks for Guwahati: **60 peer-reviewed/open-access research paper notes** and **62 real-world city, technical & ASDMA official report case study notes**.
 
 ## Subdirectories
 
 | Directory | Contents | Entry Point |
 |---|---|---|
 | `research/` | 12 per-idea research syntheses + `notes/` with **60 individual paper `.md` notes** (all with verified direct PDF links) | [research/README.md](./research/README.md) |
-| `case_study/` | 12 per-idea case study syntheses + `notes/` with **60 individual case study `.md` notes** (all with verified source links) | [case_study/README.md](./case_study/README.md) |
+| `case_study/` | 12 per-idea case study syntheses + `notes/` with **62 individual case study `.md` notes** (including official ASDMA & NER-DRR Guwahati reports) | [case_study/README.md](./case_study/README.md) |
 
 ## Quick Matrix by Idea Track
 

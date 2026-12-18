@@ -1,6 +1,6 @@
-[Home](../../Readme.md) > [02-RESEARCH&STUDY](../README.md) > **Case Studies (60 Implementations)**
+[Home](../../Readme.md) > [02-RESEARCH&STUDY](../README.md) > **Case Studies (62 Implementations)**
 
-# Real-World Case Studies Index (60 Verified Implementations)
+# Real-World Case Studies Index (62 Verified Implementations)
 
 Each idea track includes a synthesis document and 5 individual case study notes in [`notes/`](./notes/).
 
@@ -59,6 +59,7 @@ Each idea track includes a synthesis document and 5 individual case study notes 
 - **Case 3:** [Kerala 2018-2019 Monsoon Flood Monitoring Using Sentinel-1 SAR (ISPRS)](./notes/idea08-case03-kerala-2018-2019-monsoon-flood-monitoring.md) — [Source](https://isprs-archives.copernicus.org/articles/XLIV-M-3-2021/37/2021/)
 - **Case 4:** [Mumbai Spatio-Temporal Urban Flood Analysis Using Sentinel-1 SAR](./notes/idea08-case04-mumbai-spatio-temporal-urban-flood-analysi.md) — [Source](https://www.mdpi.com/2673-4834/7/3/91)
 - **Case 5:** [Bangladesh Multi-Temporal Sentinel-1 SAR Operational Flood Mapping (ICIMOD)](./notes/idea08-case05-bangladesh-multi-temporal-sentinel-1-sar-o.md) — [Source](https://lib.icimod.org/records/fysd1-g9830)
+- **Case 6:** [NER-DRR / NESAC & ASDMA Guwahati Metropolitan Area Sentinel-1 SAR Flood Report (May 2025)](./notes/idea08-case06-nesac-nerdrr-asdma-guwahati-sentinel1-sar-report-2025.md) — [Source](https://www.nerdrr.gov.in/assets/pdf/resources/GuwahatiFloodReport.pdf)
 
 ## Idea 09: [Dynamic Flood-Aware Routing, Vehicle-Depth Thresholding & Emergency Dispatch](./idea-09-flood-aware-routing.md)
 - **Case 1:** [Norfolk, Virginia: FloodMapp and Waze Real-Time Flood Rerouting Integration](./notes/idea09-case01-norfolk-virginia-floodmapp-and-waze-real-t.md) — [Source](https://www.floodmapp.com/post/rise-update-floodmapp-launches-integration-with-waze-helping-reroute-drivers-in-virginia-usa)
@@ -87,6 +88,7 @@ Each idea track includes a synthesis document and 5 individual case study notes 
 - **Case 3:** [Autodesk Digital Twins for Urban Stormwater Networks and Asset Maintenance](./notes/idea12-case03-autodesk-digital-twins-for-urban-stormwate.md) — [Source](https://damassets.autodesk.net/content/dam/autodesk/www/pdfs/fy26-q2-aec-water-digitaltwin-stormwater-ebook-en.pdf)
 - **Case 4:** [Guwahati Bharalu River Basin Priority Action Plan and Drainage Bottleneck Study (PCBA Assam)](./notes/idea12-case04-guwahati-bharalu-river-basin-priority-acti.md) — [Source](https://www.pcbassam.org/RRC%20Action%20Plan%20Final/Priority%20I/Action%20plan_Bharalu.pdf)
 - **Case 5:** [Esri India: GIS and Digital Twin for Smart City Planning and Drainage Mapping](./notes/idea12-case05-esri-india-gis-and-digital-twin-for-smart.md) — [Source](https://www.esri.in/en-in/newsroom/blog/gis-digital-twin-smart-city-planning)
+- **Case 6:** [ASDMA Guwahati City Disaster Management & Response Plan and DRIMS Flood Reports](./notes/idea12-case06-asdma-guwahati-city-disaster-management-plan-and-flood-reports.md) — [Source](https://asdma.gov.in/pdf/Guwahati%20Metro.pdf)
 
 ---
-[Home](../../Readme.md) > [02-RESEARCH&STUDY](../README.md) > **Case Studies (60 Implementations)**
+[Home](../../Readme.md) > [02-RESEARCH&STUDY](../README.md) > **Case Studies (62 Implementations)**

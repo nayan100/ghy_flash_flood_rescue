@@ -13,7 +13,7 @@ A structured research repository evaluating how to monitor, forecast, visualize 
 - **Scope Covered in This Repository:**
   - **10 Broad Solution Ideas + 2 Zoomed-In Operational Pillars (12 Tracks Total)** tailored to Guwahati's hill-valley-riverine hydrology
   - **60 Research Paper Notes** (5 verified direct PDFs per track)
-  - **60 Case Study Notes** (5 verified real-world deployments per track)
+  - **62 Case Study Notes** (5+ verified real-world deployments per track, including official ASDMA & NER-DRR Guwahati flood reports)
   - **10 Authority-Run Solutions** (ASDMA/GMDA/IITG LODESTAR, NESAC FLEWS, IFLOWS-Mumbai, CFLOWS-Chennai, Singapore PUB, Houston HCFWS, Tokyo, Bangkok, Copenhagen SURFF, Seoul)
   - **Combined Cost, Complexity, ROI, Pros & Cons**, a **Zoomed-In Sensor + Drainage Asset Twin Blueprint**, and a **3-Phase Guwahati Rollout Roadmap**
 
@@ -37,9 +37,9 @@ ghy_flash_flood_rescue/
     │   ├── idea-01-*.md .. idea-12-*.md        # Per-idea research syntheses (12 files)
     │   └── notes/                              # Individual paper notes (60 .md files)
     └── case_study/
-        ├── README.md                           # Index of 60 case studies
+        ├── README.md                           # Index of 62 case studies (incl. ASDMA reports)
         ├── idea-01-*.md .. idea-12-*.md        # Per-idea case study syntheses (12 files)
-        └── notes/                              # Individual case study notes (60 .md files)
+        └── notes/                              # Individual case study notes (62 .md files)
 ```
 
 ---
@@ -56,7 +56,7 @@ ghy_flash_flood_rescue/
 ### `02-RESEARCH&STUDY`
 - [Research & Case Studies Hub](./02-RESEARCH&STUDY/README.md)
 - [Research Index (60 Papers + Notes)](./02-RESEARCH&STUDY/research/README.md)
-- [Case Studies Index (60 Deployments + Notes)](./02-RESEARCH&STUDY/case_study/README.md)
+- [Case Studies Index (62 Deployments & ASDMA Reports)](./02-RESEARCH&STUDY/case_study/README.md)
 
 ---
 
@@ -71,8 +71,8 @@ ghy_flash_flood_rescue/
 | **05** | **1D-2D SWMM & Pump/Sluice Control** | Very High | ₹3.5–7.0 Cr | 3–5× | [5 Papers](./02-RESEARCH&STUDY/research/idea-05-swmm-1d2d-drainage.md) | [5 Cases](./02-RESEARCH&STUDY/case_study/idea-05-swmm-1d2d-drainage.md) |
 | **06** | **X-Band Radar & Satellite Nowcasting** | High | ₹6.0–12.0 Cr *(₹0.8–1.5 Cr SW-only)* | 4–6× | [5 Papers](./02-RESEARCH&STUDY/research/idea-06-xband-radar-nowcasting.md) | [5 Cases](./02-RESEARCH&STUDY/case_study/idea-06-xband-radar-nowcasting.md) |
 | **07** | **Crowdsourced Citizen Bots & NLP** | Low | ₹0.4–1.0 Cr | 8–12× | [5 Papers](./02-RESEARCH&STUDY/research/idea-07-crowdsourced-vgi-nlp.md) | [5 Cases](./02-RESEARCH&STUDY/case_study/idea-07-crowdsourced-vgi-nlp.md) |
-| **08** | **Sentinel-1 SAR & UAV Mapping** | Medium | ₹1.0–2.5 Cr | 4–6× | [5 Papers](./02-RESEARCH&STUDY/research/idea-08-sar-uav-mapping.md) | [5 Cases](./02-RESEARCH&STUDY/case_study/idea-08-sar-uav-mapping.md) |
+| **08** | **Sentinel-1 SAR & UAV Mapping** | Medium | ₹1.0–2.5 Cr | 4–6× | [5 Papers](./02-RESEARCH&STUDY/research/idea-08-sar-uav-mapping.md) | [6 Cases](./02-RESEARCH&STUDY/case_study/idea-08-sar-uav-mapping.md) |
 | **09** | **Flood-Aware Routing & Dispatch** | Medium | ₹0.8–2.0 Cr | 6–10× | [5 Papers](./02-RESEARCH&STUDY/research/idea-09-flood-aware-routing.md) | [5 Cases](./02-RESEARCH&STUDY/case_study/idea-09-flood-aware-routing.md) |
 | **10** | **Sponge-City & Smart RTC Retention** | Very High | ₹25–150+ Cr *(₹2–4 Cr RTC only)* | 5–10× | [5 Papers](./02-RESEARCH&STUDY/research/idea-10-sponge-city-rtc.md) | [5 Cases](./02-RESEARCH&STUDY/case_study/idea-10-sponge-city-rtc.md) |
 | **11** | **Zoomed-In Pillar A: Drain Sensor Mesh (LoRaWAN/GSM)** | Medium | ₹1.70–3.05 Cr | 5–8× | [5 Papers](./02-RESEARCH&STUDY/research/idea-11-drain-sensor-fouling-telemetry.md) | [5 Cases](./02-RESEARCH&STUDY/case_study/idea-11-drain-sensor-fouling-telemetry.md) |
-| **12** | **Zoomed-In Pillar B: GMC Drainage Asset Twin & Desilting CMMS** | Medium | ₹0.85–1.65 Cr | 5–8× | [5 Papers](./02-RESEARCH&STUDY/research/idea-12-drainage-asset-twin-desilting.md) | [5 Cases](./02-RESEARCH&STUDY/case_study/idea-12-drainage-asset-twin-desilting.md) |
+| **12** | **Zoomed-In Pillar B: GMC Drainage Asset Twin & Desilting CMMS** | Medium | ₹0.85–1.65 Cr | 5–8× | [5 Papers](./02-RESEARCH&STUDY/research/idea-12-drainage-asset-twin-desilting.md) | [6 Cases](./02-RESEARCH&STUDY/case_study/idea-12-drainage-asset-twin-desilting.md) |
