@@ -40,13 +40,20 @@ ghy_flash_flood_rescue/
 │       ├── README.md                           # Index of 62 case studies (incl. ASDMA reports)
 │       ├── idea-01-*.md .. idea-12-*.md        # Per-idea case study syntheses (12 files)
 │       └── notes/                              # Individual case study notes (62 .md files)
-└── 03-PRESENTATION/
-    ├── README.md                               # Presentation hub, Canva import & Marp guide
-    ├── Smart_Drainage_Guwahati_AMTRON_Pilot.pptx # 14-slide Canva-importable presentation deck
-    ├── Smart_Drainage_Guwahati_AMTRON_Pilot.pdf  # Rendered 14-slide presentation PDF
-    ├── presentation_outline.md                 # 14-slide AMTRON Tech City Azara pitch (Marp-ready)
-    ├── pilot_bom_and_architecture.md           # Lean pilot BOM, 3D Lab specs & pump logic
-    └── assets/                                 # Maps, PoC photos & generated product/3D visuals
+├── 03-PRESENTATION/
+│   ├── README.md                               # Presentation hub, Canva import & Marp guide
+│   ├── Smart_Drainage_Guwahati_AMTRON_Pilot.pptx # 14-slide Canva-importable presentation deck
+│   ├── Smart_Drainage_Guwahati_AMTRON_Pilot.pdf  # Rendered 14-slide presentation PDF
+│   ├── presentation_outline.md                 # 14-slide AMTRON Tech City Azara pitch (Marp-ready)
+│   ├── pilot_bom_and_architecture.md           # Lean pilot BOM, 3D Lab specs & pump logic
+│   └── assets/                                 # Maps, PoC photos & generated product/3D visuals
+└── 04-PILOT/
+    ├── README.md                               # 4-stage pilot roadmap, gates & stack matrix
+    ├── phase-01-bare-sensors-esp.md            # Phase 1: Bare sensors + ESP32 serial check
+    ├── phase-02-base-engine-lorawan.md         # Phase 2: Go engine + SX1278 LoRa + React HUD
+    ├── phase-03-single-drain-e2e.md            # Phase 3: 1 real drain E2E + IN865 + Pump Relay
+    ├── phase-04-techcity-full-rollout.md       # Phase 4: 20-node Tech City + 3D Holo Table + SMS/WA
+    └── bom-and-cost-summary.md                 # Consolidated BOM ledger (no double counting)
 ```
 
 ---
@@ -70,6 +77,14 @@ ghy_flash_flood_rescue/
 - [14-Slide Presentation Deck (.pptx)](./03-PRESENTATION/Smart_Drainage_Guwahati_AMTRON_Pilot.pptx) | [PDF](./03-PRESENTATION/Smart_Drainage_Guwahati_AMTRON_Pilot.pdf)
 - [AMTRON Tech City Pilot Deck Outline (Marp-Ready)](./03-PRESENTATION/presentation_outline.md)
 - [Pilot BOM, 3D Lab Specs & Controlled Setup](./03-PRESENTATION/pilot_bom_and_architecture.md)
+
+### `04-PILOT`
+- [4-Stage Pilot Roadmap & Stack Matrix](./04-PILOT/README.md)
+- [Phase 1: Bare Sensors & ESP32 Serial Check](./04-PILOT/phase-01-bare-sensors-esp.md)
+- [Phase 2: Go Engine + SX1278 LoRa + React HUD](./04-PILOT/phase-02-base-engine-lorawan.md)
+- [Phase 3: Single Real Drain E2E + IN865 + Pump Relay](./04-PILOT/phase-03-single-drain-e2e.md)
+- [Phase 4: Tech City Rollout (`20` Nodes) + 3D Holographic Table + SMS/WA](./04-PILOT/phase-04-techcity-full-rollout.md)
+- [Consolidated BOM & Cost Summary](./04-PILOT/bom-and-cost-summary.md)
 
 ---
 
