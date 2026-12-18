@@ -15,7 +15,7 @@ paginate: true
 
 <!--
 Speaker Notes:
-- Open with the core promise: we are not pitching an expensive city-wide science experiment—we are proposing a lean, practical ₹50k–₹1.9L pilot inside Tech City, Azara, co-built with AMTRON's 3D Lab, to prove how Guwahati can stop flying blind during monsoon flash floods.
+- Open with the core promise: we are pitching a lean, practical ₹48k–₹1.70L pilot inside Tech City, Azara, co-built with AMTRON's 3D Lab and visualized live on your **3D Holographic Table**, to prove how Guwahati can stop flying blind during monsoon flash floods.
 -->
 
 ---
@@ -26,7 +26,7 @@ Speaker Notes:
 2. **02 — The Proposed Solution:** Smart sensors + automated pumping + drainage asset twin
 3. **03 — How It Works:** Simple technical walkthrough & lean pilot pricing
 4. **04 — IT Park Pilot Project:** Controlled drainage simulation at Tech City, Azara
-5. **05 — Role of the 3D Lab:** Enclosures, mounts, stilling wells & demo prototypes
+5. **05 — Role of the 3D Lab:** Enclosures, mounts, stilling wells & 3D models for the Holographic Table
 6. **06 — Expected Outcomes:** Early warnings, performance data & Guwahati scalability
 
 ---
@@ -72,8 +72,8 @@ Mirrors **Singapore PUB's** proven urban flood model—**at a fraction of the co
    - Low-cost **water-level sensors** inside drains, culverts, and streams.
    - Sends live readings over **LoRaWAN / GSM** to trigger **automated alerts** and **controlled dewatering pumps**.
 2. **Pillar B — City-Wide Drainage Asset Digital Twin**
-   - Maps every **drain, culvert, and pump** (from GMC/campus records + surveys) into a **3D view**.
-   - Tracks **desilting logs, blockage reports, and maintenance schedules** directly against live sensor data.
+   - Maps every **drain, culvert, and pump** (from GMC/campus records + surveys) into a **3D digital model**.
+   - Streams directly onto the **3D Holographic Table**, tracking **desilting logs, blockage reports, and maintenance schedules** against live sensor data.
 
 <!--
 Speaker Notes:
@@ -109,8 +109,8 @@ Speaker Notes:
    - **Pressure Sensor** sits inside a **slotted protective pipe (stilling well)** in closed culverts to measure water weight even when full.
 2. **Communicate (Reliable Messaging):**
    - **LoRaWAN** sends tiny, long-range radio pings (several km, low battery, no SIM fee per node) to 1 campus gateway; **GSM** acts as backup where needed.
-3. **Visualize & Alert (Dashboard + 3D View):**
-   - Shows every drain and pump in **3D** (Green = clear, Amber = rising, Red = blocked/overflowing) and sends SMS/Telegram/dashboard alerts.
+3. **Visualize & Alert (Dashboard + 3D Holographic Table):**
+   - Streams live water levels and drainage asset health onto the **3D Holographic Table** (Guwahati city-wide & Tech City 3D model: Green = clear, Amber = rising, Red = blocked/overflowing) and sends SMS/Telegram alerts.
 4. **Act (Controlled Pumping):**
    - Smart relay automatically turns dewatering pumps **ON** at critical height and **OFF** safely when water drops (preventing dry-run burnout).
 
@@ -127,7 +127,7 @@ Speaker Notes:
 flowchart LR
   S["Drain Sensors<br/>(Ultrasonic + Pressure)"] -->|"LoRaWAN / GSM"| C["Cloud Server &<br/>Drift Check"]
   A["Drainage Asset Twin<br/>(Drains, Culverts, Pumps)"] --> C
-  C --> D["Live Dashboard & 3D View<br/>(Alerts + Desilting Map)"]
+  C --> D["3D Holographic Table & Web Dashboard<br/>(Guwahati / Tech Park 3D Twin)"]
   C -->|"Threshold Reached"| P["Smart Relay<br/>Auto Pump ON/OFF"]
 ```
 
@@ -135,7 +135,7 @@ flowchart LR
 
 <!--
 Speaker Notes:
-- Walk left-to-right in 30 seconds. Emphasize that all software components (MQTT, PostGIS, CesiumJS 3D view) can run on open-source stacks—zero expensive proprietary vendor lock-in.
+- Walk left-to-right in 30 seconds. Emphasize that all software components (MQTT, PostGIS, glTF/3D Tiles stream to the 3D Holographic Table) run on open-source stacks—zero expensive proprietary vendor lock-in.
 -->
 
 ---
@@ -144,15 +144,15 @@ Speaker Notes:
 
 | Pilot Tier | What Is Included | Est. Cost (INR) |
 |---|---|---|
-| **Tier 1: Controlled Simulation PoC** *(4–6 weeks)* | • 3 sensor nodes (2 ultrasonic + 1 pressure)<br>• LoRa/GSM modules + solar/battery power<br>• Small PVC drain simulation loop + sump pump relay<br>• 3D-printed enclosures/mounts (with 3D Lab)<br>• Cloud dashboard + 3D asset-twin prototype | **₹45,000 – ₹65,000**<br>*(Target: ~₹52,000)* |
-| **Tier 2: Tech City Campus Pilot** *(8–12 weeks)* | • 8 live ruggedized nodes across campus drains/culverts<br>• 1 rooftop LoRaWAN gateway + GSM backup<br>• Automated pump controller on 1 campus sump<br>• Full Tech City drainage twin + optional 3D scale model | **₹1.50 – ₹2.20 Lakh**<br>*(Target: ~₹1.90 Lakh)* |
+| **Tier 1: Controlled Simulation PoC** *(4–6 weeks)* | • 3 sensor nodes (2 ultrasonic + 1 pressure)<br>• LoRa/GSM modules + solar/battery power<br>• Small PVC drain simulation loop + sump pump relay<br>• 3D-printed enclosures/mounts (with 3D Lab)<br>• Cloud broker + **3D Holographic Table** twin feed | **₹42,000 – ₹60,000**<br>*(Target: ~₹48,000)* |
+| **Tier 2: Tech City Campus Pilot** *(8–12 weeks)* | • 8 live ruggedized nodes across campus drains/culverts<br>• 1 rooftop LoRaWAN gateway + GSM backup<br>• Automated pump controller on 1 campus sump<br>• Full Tech City 3D model & asset twin on **3D Holographic Table** | **₹1.40 – ₹2.00 Lakh**<br>*(Target: ~₹1.70 Lakh)* |
 
-> **Why so affordable?** Open-source software + low-cost IoT + local 3D-printed enclosures — **~10% of commercial proprietary telemetry costs.**
+> **Why so affordable?** **₹0 display hardware cost** (uses the existing **3D Holographic Table**) + open-source software + local 3D-printed enclosures — **~10% of commercial proprietary costs.**
 
 <!--
 Speaker Notes:
 - Point directly to the itemized BOM handout (`pilot_bom_and_architecture.md`) for exact unit prices.
-- Contrast clearly: ₹52k proves the entire sensor + pump + 3D twin loop in a controlled setting; ~₹1.9L proves it outdoors across Tech City during real rain before pitching ₹2.5–4.7 Cr city-wide rollout to GMC/ASDMA.
+- Contrast clearly: ₹48k proves the entire sensor + pump + 3D Holographic Table loop in a controlled setting; ~₹1.70L proves it outdoors across Tech City during real rain before pitching ₹2.5–4.7 Cr city-wide rollout to GMC/ASDMA.
 -->
 
 ---
@@ -161,9 +161,9 @@ Speaker Notes:
 
 **Why demonstrate here first before public city drains?**
 
-- **Safe, Controlled Simulation:** Test rising water, simulated **plastic/silt blockages**, sensor calibration, and auto-pump cutoffs in a **small PVC drain/tank loop** without risking public road traffic or municipal assets.
-- **1–2 Live Campus Drain Nodes:** Validate real Azara monsoon heat, humidity, and heavy rain performance right outside the lab.
-- **Built-In Innovation Ecosystem:** Tech City (AMTRON) already hosts the **3D Printing CoE**, **IoT/5G labs**, and startup space — turning the campus itself into a living showcase.
+- **Safe, Controlled Simulation:** Test rising water, simulated **plastic/silt blockages**, sensor calibration, and auto-pump cutoffs in a **small PVC drain/tank loop** while watching the response live on the **3D Holographic Table**.
+- **1–2 Live Campus Drain Nodes:** Validate real Azara monsoon heat, humidity, and heavy rain performance right outside the lab, mapped onto the **Tech Park 3D digital twin**.
+- **Built-In Innovation Ecosystem:** Tech City (AMTRON) already hosts the **3D Holographic Table**, **3D Printing CoE**, and **IoT/5G labs** — turning the campus itself into a living showcase.
 
 <!--
 Speaker Notes:
@@ -182,10 +182,10 @@ How the **Digital Design & 3D Printing Center of Excellence** powers hardware re
    - Rapidly iterated clamps and angled rain-hoods for concrete drain walls, bridges, and manhole rims.
 3. **Slotted Anti-Silt Stilling Wells:**
    - Custom perforated shrouds engineered to block plastic bags and heavy bed-load silt from burying pressure sensors.
-4. **Optional Miniature Guwahati / Tech City Demo Model:**
-   - A 3D-printed terrain + drainage scale model with live status LEDs for executive demos to ASDMA/GMC.
+4. **3D Digital Models for the Holographic Table *(Decided)*:**
+   - Co-build & optimize **3D city / Tech Park drainage models** (glTF / OBJ / 3D Tiles) so live water levels, blocked culverts, and pump states display directly on the **3D Holographic Table**.
 5. **Technical Collaboration:**
-   - Joint CAD iteration, environmental durability testing, and co-branded Assam-built hardware IP.
+   - Joint CAD iteration, environmental durability testing, and co-branded Assam-built hardware + 3D twin IP.
 
 <!--
 Speaker Notes:
@@ -200,11 +200,11 @@ Speaker Notes:
 - **Location-Specific Blockage Pinpointing:** Separate *heavy rain* from *clogged culverts* using the coupled Asset Digital Twin.
 - **Preliminary Performance Data:** Benchmark ultrasonic vs. pressure accuracy, LoRaWAN signal penetration, battery life, and silt-cleaning intervals across 1 monsoon season.
 - **Clear Path to City-Wide Scale:**
-  - **Now:** Tech City Controlled Simulation (~₹52k) → **Monsoon:** Tech City Campus Pilot (~₹1.9L) → **Next:** Bharalu/Bahini 40-node corridor & 60-ward GMC integration alongside **ASDMA / LODESTAR**.
+  - **Now:** Tech City Controlled Simulation (~₹48k) → **Monsoon:** Tech City Campus Pilot (~₹1.70L) → **Next:** Bharalu/Bahini 40-node corridor & 60-ward GMC integration viewed on the **Guwahati 3D Holographic Table** alongside **ASDMA / LODESTAR**.
 
 <!--
 Speaker Notes:
-- Close by summarizing the win-win: minimal upfront risk (~₹52k PoC), concrete local hardware R&D with AMTRON's 3D Lab, and verified performance data ready for ASDMA/GMDA/GMC adoption.
+- Close by summarizing the win-win: minimal upfront risk (~₹48k PoC), zero extra display hardware cost by using the existing 3D Holographic Table, concrete local hardware R&D with AMTRON's 3D Lab, and verified data ready for ASDMA/GMDA/GMC adoption.
 -->
 
 ---

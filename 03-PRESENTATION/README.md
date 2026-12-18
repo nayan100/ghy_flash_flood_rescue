@@ -8,8 +8,8 @@ This directory contains the stakeholder presentation outline and supporting pilo
 
 | Document | Purpose |
 |---|---|
-| [presentation_outline.md](./presentation_outline.md) | **14-slide Marp-ready Markdown deck** covering all 6 core topics (`01` Problem through `06` Expected Outcomes), plain-language technical explanations, lean pilot pricing, speaker notes, and Q&A backup slides. |
-| [pilot_bom_and_architecture.md](./pilot_bom_and_architecture.md) | Itemized **Pilot Bill of Materials (BOM)** (Tier 1 Controlled Simulation ₹45k–₹65k & Tier 2 Campus Pilot ₹1.45L–₹2.15L), Tech City Azara setup diagram, pump relay logic, and 3D Lab PETG/ASA enclosure & mounting specs. |
+| [presentation_outline.md](./presentation_outline.md) | **14-slide Marp-ready Markdown deck** covering all 6 core topics (`01` Problem through `06` Expected Outcomes), plain-language walkthrough, **3D Holographic Table** visualization flow, lean pilot pricing, speaker notes, and Q&A backup slides. |
+| [pilot_bom_and_architecture.md](./pilot_bom_and_architecture.md) | Rechecked itemized **Pilot Bill of Materials (BOM)** (Tier 1 Controlled Simulation `₹48,000` & Tier 2 Campus Pilot `₹1,70,000` leveraging the existing **3D Holographic Table**), Tech City Azara setup diagram, pump relay logic, and 3D Lab PETG/ASA enclosure & 3D model specs. |
 
 ## How to Render / Export Slides (Marp)
 
