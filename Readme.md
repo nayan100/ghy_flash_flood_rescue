@@ -41,9 +41,12 @@ ghy_flash_flood_rescue/
 │       ├── idea-01-*.md .. idea-12-*.md        # Per-idea case study syntheses (12 files)
 │       └── notes/                              # Individual case study notes (62 .md files)
 └── 03-PRESENTATION/
-    ├── README.md                               # Presentation hub & Marp export guide
+    ├── README.md                               # Presentation hub, Canva import & Marp guide
+    ├── Smart_Drainage_Guwahati_AMTRON_Pilot.pptx # 14-slide Canva-importable presentation deck
+    ├── Smart_Drainage_Guwahati_AMTRON_Pilot.pdf  # Rendered 14-slide presentation PDF
     ├── presentation_outline.md                 # 14-slide AMTRON Tech City Azara pitch (Marp-ready)
-    └── pilot_bom_and_architecture.md           # Lean pilot BOM, 3D Lab specs & pump logic
+    ├── pilot_bom_and_architecture.md           # Lean pilot BOM, 3D Lab specs & pump logic
+    └── assets/                                 # Maps, PoC photos & generated product/3D visuals
 ```
 
 ---
@@ -63,7 +66,8 @@ ghy_flash_flood_rescue/
 - [Case Studies Index (62 Deployments & ASDMA Reports)](./02-RESEARCH&STUDY/case_study/README.md)
 
 ### `03-PRESENTATION`
-- [Presentation Hub & Export Guide](./03-PRESENTATION/README.md)
+- [Presentation Hub & Canva/Marp Guide](./03-PRESENTATION/README.md)
+- [14-Slide Presentation Deck (.pptx)](./03-PRESENTATION/Smart_Drainage_Guwahati_AMTRON_Pilot.pptx) | [PDF](./03-PRESENTATION/Smart_Drainage_Guwahati_AMTRON_Pilot.pdf)
 - [AMTRON Tech City Pilot Deck Outline (Marp-Ready)](./03-PRESENTATION/presentation_outline.md)
 - [Pilot BOM, 3D Lab Specs & Controlled Setup](./03-PRESENTATION/pilot_bom_and_architecture.md)
 
