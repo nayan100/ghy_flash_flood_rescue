@@ -2,24 +2,24 @@
 
 # Phase 2 — Go Base Ingestion Engine + ESP32/SX1278 LoRa TX/RX + Delta Alerts
 
-> **Objective:** Cut the USB cable between the sensor rig and workstation using a low-cost **ESP32 + SX1278 LoRa TX/RX pair (~₹2k)**, build the core **Go ingestion & sliding-window `Δh` / `dh/dt` alerting engine**, store telemetry in **Mosquitto + TimescaleDB**, and surface live readings & water-level change alerts in a **React/CesiumJS HUD**.  
+> **Objective:** Cut the USB cable between the sensor rig and workstation using a low-cost **ESP32 + SX1278 LoRa TX/RX pair (`~₹1,098` RF add-on)**, build the core **Go ingestion & sliding-window `Δh` / `dh/dt` alerting engine**, store telemetry in **Mosquitto + TimescaleDB**, and surface live readings & water-level change alerts in a **React/CesiumJS HUD**.  
 > **Scope Boundary:** Uses **React/CesiumJS HUD alerts only** (no Unity/Unreal 3D Holographic Table, no Telegram, no SMS, no WhatsApp). Pump automation uses a simulated LED/HUD indicator. **Phase 3** swaps only the RF transport layer to an 8-ch IN865 LoRaWAN gateway without changing core Go alerting logic.
 
 ---
 
-## 1. Itemized Bill of Materials (BOM)
+## 1. Itemized Bill of Materials (BOM) — Robu.in & Robocraze.com Verified
 
-| Item # | Component | Specification | Qty | Unit Cost (₹) | Net-New Cost (₹) | Notes |
+| Item # | Component | Specification & Vendor Benchmark | Qty | Unit Cost (₹) | Net-New Cost (₹) | Notes |
 |---|---|---|---:|---:|---:|---|
-| P2-CF | **Phase 1 Bench Kit (Carried Forward)** | `2 × ESP32`, `JSN-SR04T`, `Pressure`, `DS18B20`, `ADS1115`, Breadboard, Drum | 1 | — | **0** | Already purchased (`₹4,400` value) |
-| P2-01 | **SX1278 LoRa Transceivers (Ra-02)** | SPI LoRa modules (1 TX on Sensor ESP32, 1 RX on Bridge ESP32) | 2 | 550 | 1,100 | TX/RX bench RF link |
-| P2-02 | **RF Breakout & Whip Antennas** | Ra-02 adapter headers + U.FL-to-SMA pigtails + `3–5 dBi` whip antennas | 2 | 450 | 900 | Brings LoRa TX/RX kit to exact **₹2,000** |
-| P2-03 | **Simulated Pump Output Kit** | LED bar/green+red indicator LEDs, `220 Ω` resistors, push-button, buzzer | 1 | 200 | 200 | Simulates `>=75%` pump ON trigger |
-| P2-04 | **Portable TX Battery Test Kit** | `3.7 V 18650` cell + holder + `TP4056` charger + `AMS1117-3.3V` | 1 | 500 | 500 | Enables untethered 200–500 m range test |
+| P2-CF | **Phase 1 Bench Kit (Carried Forward)** | `2 × ESP32`, `JSN-SR04T`, `HX710B` Dip-Tube, `DS18B20`, Breadboard, Drum | 1 | — | **0** | Already purchased (`₹1,885` value) |
+| P2-01 | **SX1278 LoRa Transceivers (Ra-02)** | `433 MHz` SPI LoRa modules (1 TX + 1 RX) — *Robocraze ₹379 (Robu ₹749)* | 2 | 379 | 758 | TX/RX bench RF link |
+| P2-02 | **LoRa Antennas & Breakout Pack** | Rubber/whip antennas (`₹70` Robu) + U.FL-to-SMA pigtails & headers (`₹100`) | 2 | 170 | 340 | Total LoRa TX/RX RF add-on = **₹1,098** |
+| P2-03 | **Simulated Pump Output Kit** | LEDs, `220 Ω` resistors, active buzzer, tactile push-button — *Robu/Robocraze* | 1 | 100 | 100 | Simulates `>=75%` pump ON trigger |
+| P2-04 | **Portable TX Battery Test Kit** | `18650 2600 mAh` (`₹387` Robu) + `TP4056` (`₹22` Robocraze) + holder (`₹31`) | 1 | 440 | 440 | Enables untethered 250 m range test |
 | P2-05 | **Lab Host Workstation** | Existing Linux/Docker laptop running Go engine, Mosquitto, TimescaleDB, React | 1 | 0 | 0 | Existing dev machine |
-| | **Phase 2 Net-New Total** | | | | **₹2,700** | *Cumulative spend (P1+P2): ₹7,100* |
+| | **Phase 2 Net-New Total** | | | | **₹1,638** | *Cumulative spend (P1+P2): ₹3,523* |
 
-> **RF Band Note:** The `SX1278 (Ra-02)` pair operates at `433 MHz` for ultra-cheap indoor/corridor R&D verification (~₹2,000 total pair) with **identical SPI packet framing (`12-byte` binary struct)** to the `865–867 MHz` (`IN865`) LoRaWAN modules deployed in Phase 3 & Phase 4.
+> **RF Band Note:** The `SX1278 (Ra-02)` pair operates at `433 MHz` (`₹1,098` total pair) for low-cost indoor/corridor R&D verification with **identical SPI packet framing (`12-byte` binary struct)** to the `865–868 MHz` (`IN865`) LoRaWAN modules deployed in Phase 3 & Phase 4.
 
 ---
 

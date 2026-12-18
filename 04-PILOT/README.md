@@ -2,7 +2,7 @@
 
 # `04-PILOT` — 4-Stage Progressive Pilot & Tech City Azara Rollout Blueprint
 
-A phased engineering execution plan taking the Guwahati / AMTRON smart drainage solution from a **₹4,400 bare sensor bench check** to a **20-node campus-wide Tech City Azara rollout** driving both a **React/CesiumJS HUD** and AMTRON's **Unity/Unreal 3D Holographic Table**.
+A phased engineering execution plan taking the Guwahati / AMTRON smart drainage solution from a **₹1,885 bare sensor bench check** to a **20-node campus-wide Tech City Azara rollout** (`₹1,83,835` cumulative across all 4 stages, benchmarked against **Robu.in** and **Robocraze.com** Indian retail pricing) driving both a **React/CesiumJS HUD** and AMTRON's **Unity/Unreal 3D Holographic Table**.
 
 > [!NOTE]
 > Every stage below isolates **one major engineering risk** at a time (Sensor Physics → RF & Delta Engine → Real Drain Hardware & Pump Actuation → Campus Topology, 3D Holographic Table & SMS/WhatsApp Escalation) with explicit **Go/No-Go exit gates**.
@@ -13,9 +13,9 @@ A phased engineering execution plan taking the Guwahati / AMTRON smart drainage 
 
 ```mermaid
 flowchart LR
-    P1["Phase 1: Bare Bench<br/>Sensors + ESP32 Serial<br/>₹4,400 net new"] -->|"Gate 1: ±10mm accuracy<br/>4h burn-in passed"| P2["Phase 2: Base Engine<br/>SX1278 LoRa + Go + Δh<br/>React/CesiumJS HUD<br/>₹2,700 net new"]
-    P2 -->|"Gate 2: ≥250m LoRa link<br/>Δh alert <2s in HUD"| P3["Phase 3: 1 Real Drain E2E<br/>IN865 8-ch Gw + ChirpStack<br/>3D Lab Case + Pump Relay<br/>₹46,000 net new"]
-    P3 -->|"Gate 3: 14-day soak<br/>Auto pump 75%/25% + QA"| P4["Phase 4: Tech City Rollout<br/>18 Active + 2 Spares + 2 Gw<br/>Unity/Unreal 3D Table + SMS/WA<br/>₹2,26,000 net new"]
+    P1["Phase 1: Bare Bench<br/>Sensors + ESP32 Serial<br/>₹1,885 net new"] -->|"Gate 1: ±10mm accuracy<br/>4h burn-in passed"| P2["Phase 2: Base Engine<br/>SX1278 LoRa + Go + Δh<br/>React/CesiumJS HUD<br/>₹1,638 net new"]
+    P2 -->|"Gate 2: ≥250m LoRa link<br/>Δh alert <2s in HUD"| P3["Phase 3: 1 Real Drain E2E<br/>IN865 8-ch Gw + ChirpStack<br/>3D Lab Case + Pump Relay<br/>₹35,874 net new"]
+    P3 -->|"Gate 3: 14-day soak<br/>Auto pump 75%/25% + QA"| P4["Phase 4: Tech City Rollout<br/>18 Active + 2 Spares + 2 Gw<br/>Unity/Unreal 3D Table + SMS/WA<br/>₹1,44,438 net new"]
 ```
 
 ---
@@ -26,11 +26,11 @@ Each document contains a complete **Itemized BOM, Architecture Diagram, Mermaid 
 
 | File | Stage | Core Deliverable | Net-New Cost (₹) | Cumulative (₹) |
 |---|---|---|---:|---:|
-| [phase-01-bare-sensors-esp.md](./phase-01-bare-sensors-esp.md) | **Phase 1** | Bare sensors (`JSN-SR04T` + `Hydrostatic` + `DS18B20`) + `ESP32` USB serial console verification | ₹4,400 | ₹4,400 |
-| [phase-02-base-engine-lorawan.md](./phase-02-base-engine-lorawan.md) | **Phase 2** | `ESP32 + SX1278` LoRa TX/RX pair + **Go** `Δh` ingestion engine + Mosquitto + TimescaleDB + **React/CesiumJS HUD alerts** | ₹2,700 | ₹7,100 |
-| [phase-03-single-drain-e2e.md](./phase-03-single-drain-e2e.md) | **Phase 3** | **1 real drain E2E** at Tech City Azara: **8-ch IN865 LoRaWAN Gateway + ChirpStack**, 3D Lab ASA/PETG enclosure + slotted stilling well, solar/LiFePO4, **physical AC pump relay**, React/CesiumJS HUD | ₹46,000 | ₹53,100 |
-| [phase-04-techcity-full-rollout.md](./phase-04-techcity-full-rollout.md) | **Phase 4** | **Full Tech City Azara rollout (`18 active + 2 spare = 20` nodes)**, 2 N+1 gateways, 2 automated sumps, PostGIS twin + choke detection, **React/CesiumJS HUD + Unity/Unreal 3D Holographic Table + SMS & WhatsApp alerts** | ₹2,26,000 | **₹2,79,100** |
-| [bom-and-cost-summary.md](./bom-and-cost-summary.md) | **BOM** | Consolidated phase-by-phase BOM ledger separating reused hardware from net-new spend (zero double counting) | — | **₹2,79,100** |
+| [phase-01-bare-sensors-esp.md](./phase-01-bare-sensors-esp.md) | **Phase 1** | Bare sensors (`JSN-SR04T` + `HX710B` Dip-Tube + `DS18B20`) + `ESP32` USB serial console verification | ₹1,885 | ₹1,885 |
+| [phase-02-base-engine-lorawan.md](./phase-02-base-engine-lorawan.md) | **Phase 2** | `ESP32 + SX1278` LoRa TX/RX pair + **Go** `Δh` ingestion engine + Mosquitto + TimescaleDB + **React/CesiumJS HUD alerts** | ₹1,638 | ₹3,523 |
+| [phase-03-single-drain-e2e.md](./phase-03-single-drain-e2e.md) | **Phase 3** | **1 real drain E2E** at Tech City Azara: **8-ch IN865 LoRaWAN Gateway + ChirpStack**, 3D Lab ASA/PETG enclosure + slotted stilling well, solar/LiFePO4, **physical AC pump relay**, React/CesiumJS HUD | ₹35,874 | ₹39,397 |
+| [phase-04-techcity-full-rollout.md](./phase-04-techcity-full-rollout.md) | **Phase 4** | **Full Tech City Azara rollout (`18 active + 2 spare = 20` nodes)**, 2 N+1 gateways, 2 automated sumps, PostGIS twin + choke detection, **React/CesiumJS HUD + Unity/Unreal 3D Holographic Table + SMS & WhatsApp alerts** | ₹1,44,438 | **₹1,83,835** |
+| [bom-and-cost-summary.md](./bom-and-cost-summary.md) | **BOM** | Consolidated phase-by-phase BOM ledger benchmarked on Robu.in & Robocraze.com (zero double counting) | — | **₹1,83,835** |
 
 ---
 

@@ -7,20 +7,21 @@
 
 ---
 
-## 1. Itemized Bill of Materials (BOM)
+## 1. Itemized Bill of Materials (BOM) — Robu.in & Robocraze.com Verified
 
-All items purchased in Phase 1 are **100% reusable** in the Phase 2 bench rig and remain as the permanent lab calibration/regression fixture during Phases 3–4.
+All prices below reflect verified Indian retail listings (incl. GST) on **Robu.in** and **Robocraze.com**. All Phase 1 items reuse 100% into Phase 2 and stay permanently on the lab calibration bench.
 
-| Item # | Component | Specification | Qty | Unit Cost (₹) | Net-New Cost (₹) | Reuse Path |
+| Item # | Component | Specification & Vendor Benchmark | Qty | Unit Cost (₹) | Net-New Cost (₹) | Reuse Path |
 |---|---|---|---:|---:|---:|---|
-| P1-01 | **ESP32-WROOM-32 DevKit v1** | 38-pin, CP2102 USB-UART, Wi-Fi/BLE (1 active + 1 spare) | 2 | 450 | 900 | Reused as TX & RX MCUs in Phase 2 |
-| P1-02 | **Waterproof Ultrasonic Sensor** | `JSN-SR04T v3.0` (`25 cm – 4.5 m`, 5V UART/Trig-Echo, IP66 probe) | 1 | 350 | 350 | Reused in Phase 2 LoRa TX rig |
-| P1-03 | **Hydrostatic Pressure Sensor** | Submersible `0–5 m` (`0.5–4.5 V` / `4–20 mA` SS316 probe, 5m cable) | 1 | 1,800 | 1,800 | Reused in Phase 2 LoRa TX rig |
-| P1-04 | **Waterproof Temp Probe** | `DS18B20` Stainless (`1-Wire`, ±0.5 °C) + `4.7 kΩ` pull-up resistor | 1 | 150 | 150 | Reused for speed-of-sound comp |
-| P1-05 | **16-Bit I2C ADC + Shunt** | `ADS1115` breakout + `150 Ω 0.1%` precision resistor | 1 | 250 | 250 | Reads pressure sensor cleanly |
-| P1-06 | **Bench Prototyping Kit** | 830-pt breadboard + 40-pc Dupont M-M/M-F/F-F jumpers | 1 | 300 | 300 | Permanent lab bench tool |
-| P1-07 | **Calibration Test Fixture** | USB data cable + 100 L plastic drum (`60–80 cm` depth) + steel ruler | 1 | 650 | 650 | Permanent calibration drum |
-| | **Phase 1 Net-New Total** | | | | **₹4,400** | *Carried forward from prior: ₹0* |
+| P1-01 | **ESP32-WROOM-32 DevKit v1** | 38-pin CP2102 (1 active + 1 spare) — *Robocraze ₹412–₹455 / Robu ₹459* | 2 | 420 | 840 | Reused as TX & RX MCUs in Phase 2 |
+| P1-02 | **Waterproof Ultrasonic Sensor** | `JSN-SR04T` (`25 cm – 4.5 m`, IP66 probe) — *Robu.in ₹105 (Robocraze ₹249)* | 1 | 105 | 105 | Reused in Phase 2 LoRa TX rig |
+| P1-03 | **Hydrostatic Air-Column Pressure Sensor** | `HX710B` (`0–40 kPa` / `0–4 m H₂O`) + `2 m` silicone dip-tube — *Robu.in ₹149–₹179 + hose ₹31* | 1 | 200 | 200 | Replaces ₹6,249 submersible probe for lean bench/drain sensing |
+| P1-04 | **Waterproof Temp Probe** | `DS18B20` Stainless (`1 m`, ±0.5 °C) + `4.7 kΩ` — *Robu.in ₹61–₹99* | 1 | 75 | 75 | Reused for speed-of-sound comp |
+| P1-05 | **Bench Prototyping Kit** | `840-pt` breadboard (*₹75*) + jumper wire kit (*₹140*) — *Robocraze* | 1 | 215 | 215 | Permanent lab bench tool |
+| P1-06 | **Calibration Test Fixture** | Micro-USB data cable + local `60–100 L` plastic drum + steel ruler | 1 | 450 | 450 | Permanent calibration drum |
+| | **Phase 1 Net-New Total** | | | | **₹1,885** | *Carried forward from prior: ₹0* |
+
+> **Optional Industrial Probe Note:** For deep/turbulent sewage testing later, **DFRobot Gravity GL-136 (`0–5 m`, `4–20 mA` SS316)** is available on Robocraze (`₹6,249`) + **ADS1115 16-bit ADC** (`₹125` on Robu.in). Using `HX710B` + an air-bell dip tube keeps all electronics dry and cuts Phase 1–4 pressure sensing cost by **>95%**.
 
 ---
 
@@ -33,14 +34,12 @@ Phase 1 isolates **physical sensing accuracy** from communications or UI bugs us
 |                 100 L Bench Calibration Tank                      |
 |                                                                   |
 |  [JSN-SR04T Probe]  --> Downward air-gap distance D_air (mm)     |
-|  [Pressure Probe ]  --> Hydrostatic column pressure P_raw (mV)    |
+|  [HX710B Pressure]  --> Air-column dip-tube pressure P_raw (24-bit)|
 |  [DS18B20 Probe  ]  --> Water/air temperature T_c (deg C)        |
 +---------+--------------------+---------------------+--------------+
-          | Trigger/Echo       | 4-20mA/0.5-4.5V     | 1-Wire (4.7k pull-up)
+          | Trigger/Echo       | 2-wire SCK/OUT      | 1-Wire (4.7k pull-up)
           v                    v                     v
-      GPIO 5/18          [ADS1115 16-bit ADC]     GPIO 4
-                               | I2C (SDA 21 / SCL 22)
-                               v
+      GPIO 5/18         GPIO 21/22 (HX710B ADC)   GPIO 4
 +-------------------------------------------------------------------+
 |                     ESP32-WROOM-32 Firmware                       |
 |  1. Oversample burst (N=7 ultrasonic, N=10 ADC, N=1 temp)         |
@@ -62,11 +61,12 @@ Phase 1 isolates **physical sensing accuracy** from communications or UI bugs us
 
 | Signal | ESP32 GPIO | Interface | Electrical Notes |
 |---|---|---|---|
-| `US_TRIG` | `GPIO 5` | Digital Out (3.3 V) | `JSN-SR04T` accepts 3.3 V trigger pulse (`15 µs`) |
-| `US_ECHO` | `GPIO 18` | Digital In (via `1kΩ/2kΩ` divider) | Steps 5 V `ECHO` safely down to `3.33 V` |
-| `ADC_SDA` / `ADC_SCL` | `GPIO 21` / `GPIO 22` | I2C (`0x48`) | Reads `ADS1115` differential/single-ended `A0` (`0.6–3.0 V` across `150 Ω`) |
-| `TEMP_ONEWIRE` | `GPIO 4` | 1-Wire | Requires external `4.7 kΩ` resistor to `3.3 V` |
-| `UART0_TX/RX` | `GPIO 1` / `GPIO 3` | USB-UART (`115200 baud`) | Streams NDJSON calibration frames to workstation |
+| `US_TRIG / ECHO` | `GPIO 5 / 18` | Digital + `1kΩ/2kΩ` divider | Steps 5 V `ECHO` safely down to `3.33 V` |
+| `PR_SCK / PR_OUT` | `GPIO 21 / 22` | `HX710B` 24-bit clocked | Reads `0–40 kPa` dip-tube column cleanly |
+| `TEMP_ONEWIRE` | `GPIO 4` | `1-Wire` | External `4.7 kΩ` resistor to `3.3 V` |
+| `UART0_TX/RX` | `GPIO 1 / GPIO 3` | USB-UART (`115200 baud`) | Streams NDJSON calibration frames |
+
+*(If substituting the optional `4–20 mA` industrial `GL-136` probe, connect `150 Ω` shunt to `ADS1115` I2C on `GPIO 21 / 22` at `0x48`.)*
 
 ---
 
@@ -74,7 +74,7 @@ Phase 1 isolates **physical sensing accuracy** from communications or UI bugs us
 
 ```mermaid
 flowchart TD
-    A[Power On ESP32 @ 115200 baud] --> B[Init I2C ADS1115, 1-Wire DS18B20, GPIO5/18]
+    A[Power On ESP32 @ 115200 baud] --> B[Init HX710B 24-bit, 1-Wire DS18B20, GPIO5/18]
     B --> C[Load Mount Height H_mount & Pressure Calib m,c from NVS Flash]
     C --> D[Read DS18B20 Temp T_c]
     D --> E[Take 7 Ultrasonic Echo Samples @ 60ms spacing]
@@ -82,7 +82,7 @@ flowchart TD
     F -- No --> G[Set FLAG_US_TIMEOUT & Fall Back to Pressure]
     F -- Yes --> H[Temp-Compensate Distance & Take Median D_air_mm]
     H --> I[Compute h_us_mm = H_mount_mm - D_air_mm]
-    G --> J[Read 10 ADS1115 Samples -> Mean V_adc -> h_pr_mm]
+    G --> J[Read 10 HX710B Samples -> Mean kPa -> h_pr_mm]
     I --> J
     J --> K{Cross-Check abs_diff <= 30mm?}
     K -- Yes --> L[Status = OK, Fused Depth = weighted average]
@@ -98,7 +98,7 @@ flowchart TD
 
 | ID | Requirement | Acceptance Criteria |
 |---|---|---|
-| **P1-FR-01** | **Dual-Channel Acquisition** | Firmware reads both `JSN-SR04T` ultrasonic echo duration and `ADS1115` hydrostatic voltage + `DS18B20` temperature in one cycle. |
+| **P1-FR-01** | **Dual-Channel Acquisition** | Firmware reads both `JSN-SR04T` ultrasonic echo duration and `HX710B` air-column pressure + `DS18B20` temperature in one cycle. |
 | **P1-FR-02** | **Temperature Compensation** | Ultrasonic distance adjusts dynamically using measured ambient temperature (`v = 331.3 + 0.606 * T_c`). |
 | **P1-FR-03** | **Median Noise Filtering** | Each telemetry cycle discards single-sample ultrasonic spikes/dropouts using an odd-window median filter (`N = 7`). |
 | **P1-FR-04** | **2-Point Bench Calibration** | Serial CLI accepts interactive commands (`SET_MOUNT <mm>`, `CAL_ZERO`, `CAL_SPAN <mm>`) saved in ESP32 NVS EEPROM. |
