@@ -7,21 +7,21 @@
 
 ---
 
-## 1. Itemized Bill of Materials (BOM)
+## 1. Itemized Bill of Materials (BOM) — Robu.in & Robocraze.com Verified
 
-| Item # | Component | Specification | Qty | Unit Cost (₹) | Net-New Cost (₹) | Notes |
+| Item # | Component | Specification & Vendor Benchmark | Qty | Unit Cost (₹) | Net-New Cost (₹) | Notes |
 |---|---|---|---:|---:|---:|---|
-| P3-CF | **Phases 1–2 Lab Bench Kit (Retained)** | Bench calibration drum, SX1278 TX/RX pair, spare DevKit | 1 | — | **0** | Kept intact in lab (`₹7,100` prior spend) |
-| P3-01 | **8-Ch IN865 LoRaWAN Gateway** | Outdoor/indoor `865–867 MHz` 8-channel gateway + `5.8 dBi` antenna + PoE injector | 1 | 18,500 | 18,500 | Carries into Phase 4 as Gateway #1 |
-| P3-02 | **Field Node #1 Core Electronics** | `ESP32-WROOM-32` + `SX1276 (RFM95W 865 MHz)` + `3 dBi` SMA antenna + conformal PCB | 1 | 1,450 | 1,450 | India ISM compliant OTAA node |
-| P3-03 | **Field Node #1 Sensor Suite** | IP68 ultrasonic (`A02YYUW/JSN-SR04T`) + `0–5m` IP68 pressure + `DS18B20` + `ADS1115` + `INA219` | 1 | 2,850 | 2,850 | Adds `INA219` solar/battery telemetry |
-| P3-04 | **Solar & LiFePO4 Power Subsystem** | `10 W` 12 V monocrystalline panel + `6 Ah LiFePO4` battery + MPPT solar charger + `3.3V/5V` buck | 1 | 2,800 | 2,800 | 5+ days autonomy in monsoon cloud cover |
-| P3-05 | **3D Lab Enclosure (PETG/ASA)** | UV-resistant dual-compartment IP65 3D-printed housing, silicone O-ring, PG9/PG11 glands, SS screws | 1 | 1,600 | 1,600 | Fabricated at AMTRON 3D Printing Lab |
-| P3-06 | **Slotted Anti-Silt Stilling Well** | `1.5 m` perforated uPVC/HDPE stilling tube, silt cap, SS L-brackets & anchor bolts | 1 | 1,200 | 1,200 | Rejects floating plastic & dampens turbulence |
-| P3-07 | **Physical Pump Smart Relay Node** | `ESP32` + 2-ch opto-relay + `25 A` DIN AC contactor + dry-run float switch + `AUTO/OFF/MAN` selector + MCB | 1 | 3,800 | 3,800 | Controls 1 real pilot sump pump (`<= 2 HP`) |
-| P3-08 | **On-Premise Edge Server** | Mini PC / Raspberry Pi 5 (`8 GB RAM`, `256 GB NVMe`) + PSU + Mini DC UPS | 1 | 11,500 | 11,500 | Hosts ChirpStack, Mosquitto, Go, DB, HUD |
-| P3-09 | **Field Cabling & Site Consumables** | `30 m` Cat6 outdoor PoE cable, HDPE flex conduits, glands, desiccant packs, zip ties | 1 | 2,300 | 2,300 | Field civil & electrical installation |
-| | **Phase 3 Net-New Total** | | | | **₹46,000** | *Cumulative spend (P1–P3): ₹53,100* |
+| P3-CF | **Phases 1–2 Lab Bench Kit (Retained)** | Bench calibration drum, SX1278 TX/RX pair, spare DevKit | 1 | — | **0** | Kept intact in lab (`₹3,523` prior spend) |
+| P3-01 | **8-Ch LoRaWAN Gateway (`865–868 MHz`)** | `Seeed SenseCAP M2 (SX1302)` multi-platform gateway — *Robu.in ₹13,699* | 1 | 13,699 | 13,699 | Carries into Phase 4 as Gateway #1 (`IN865` channel plan) |
+| P3-02 | **Field Node #1 Core Electronics** | `ESP32` (*₹420*) + `Ai-Thinker Ra-08H 868 MHz` (*₹739* Robu) + `868 MHz` whip (*₹89* Robu) + PCB (*₹120*) | 1 | 1,368 | 1,368 | India ISM OTAA node (*optional RFM95W ₹1,089 adds ₹350*) |
+| P3-03 | **Field Node #1 Sensor Suite** | `JSN-SR04T` (*₹105* Robu) + `HX710B` dip-tube (*₹200* Robu) + `DS18B20` (*₹75* Robu) + `INA219` (*₹140* Robu) | 1 | 520 | 520 | *Optional GL-136 SS316 submersible probe ₹6,249 on Robocraze* |
+| P3-04 | **Solar & LiFePO4 Power Subsystem** | `10 W` 12 V panel (*₹1,047*) + `3.2 V 6 Ah LiFePO4` (*₹499*) + `CN3791` MPPT (*₹199*) + buck/fuse (*₹155*) — *Robu.in* | 1 | 1,900 | 1,900 | 5+ days autonomy in monsoon cloud cover |
+| P3-05 | **3D Lab Enclosure (PETG/ASA)** | ASA filament (`~300 g`) + silicone O-ring + `PG9/PG11` glands + SS fasteners | 1 | 950 | 950 | Printed on existing AMTRON 3D Lab printers |
+| P3-06 | **Slotted Anti-Silt Stilling Well** | `1.5 m` perforated uPVC/HDPE stilling tube, silt cap, SS L-brackets & anchor bolts | 1 | 750 | 750 | Rejects floating plastic & dampens turbulence |
+| P3-07 | **Physical Pump Smart Relay Node** | `ESP32` (*₹420*) + `2-ch Opto Relay` (*₹75* Robocraze) + `Float Switch` (*₹242* Robocraze) + `CJX2 25A` Contactor/MCB/Switch (*₹1,450*) | 1 | 2,187 | 2,187 | Controls 1 real pilot sump pump (`<= 2 HP`) |
+| P3-08 | **On-Premise Edge Server** | `Raspberry Pi 4 Model B 4GB` (*₹11,519* Robu.in) + `64 GB` high-endurance SD/PSU/case (*₹1,481*) | 1 | 13,000 | 13,000 | *₹0 if hosted on an existing AMTRON Linux PC* |
+| P3-09 | **Field Cabling & Site Consumables** | `30 m` Cat6 outdoor PoE cable, HDPE flex conduits, glands, desiccant, zip ties | 1 | 1,500 | 1,500 | Field civil & electrical installation |
+| | **Phase 3 Net-New Total** | | | | **₹35,874** | *Cumulative (P1–P3): ₹39,397 (or ₹26,397 w/ existing PC)* |
 
 ---
 

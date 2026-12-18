@@ -7,23 +7,25 @@
 
 ---
 
-## 1. Itemized Bill of Materials (BOM)
+## 1. Itemized Bill of Materials (BOM) — Robu.in & Robocraze.com Verified
 
-Phase 4 carries forward **Field Node #1**, **Gateway #1**, **Pump Controller #1**, and **Edge Server** from Phase 3 (`₹0` repeat spend) and expands to a **20-node campus fleet** (`18` active + `2` field-ready hot spares):
+Phase 4 carries forward **Field Node #1**, **Gateway #1**, **Pump Controller #1**, and **RPi 4 Edge Server** from Phase 3 (`₹0` repeat spend) and expands to a **20-node campus fleet** (`18` active + `2` field-ready hot spares):
 
-| Item # | Component | Specification | Qty | Unit Cost (₹) | Net-New Cost (₹) | Notes |
+| Item # | Component | Specification & Vendor Benchmark | Qty | Unit Cost (₹) | Net-New Cost (₹) | Notes |
 |---|---|---|---:|---:|---:|---|
-| P4-CF | **Phase 3 Active Assets (Carried Forward)** | Node #1 (`Dual`), Gateway #1, Pump #1, Edge Server | 1 set | — | **0** | Already deployed on campus |
-| P4-01 | **Ultrasonic Side-Drain Nodes** | `ESP32 + SX1276 + IP68 Ultrasonic + DS18B20 + Solar/LiFePO4 + 3D ASA Case + Stilling Well` | 12 | 6,500 | 78,000 | Shallow campus roadside drains |
-| P4-02 | **Dual-Sensor Culvert/Sump Nodes** | `Ultrasonic + IP68 Hydrostatic Pressure + DS18B20 + INA219 + Solar/LiFePO4 + 3D Case + Well` | 5 | 9,500 | 47,500 | Plus 1 carried = **6 active** critical culverts/sumps |
-| P4-03 | **Hot-Spare Complete Node Kits** | Pre-flashed spare nodes (`1` ultrasonic + `1` dual) for rapid swap | 2 | 7,500 | 15,000 | Total campus node inventory = **20** (`18 active + 2 spare`) |
-| P4-04 | **2nd IN865 LoRaWAN Gateway Kit** | `8-ch 865–867 MHz` gateway + rooftop mast + RF lightning arrestor + PoE | 1 | 21,000 | 21,000 | N+1 campus overlap (East + West roofs) |
-| P4-05 | **2nd Pump Smart Relay Panel** | `ESP32 + Opto-Relay + 25A Contactor + Float + AUTO/OFF/MAN Switch + MCB` | 1 | 3,800 | 3,800 | Automates Sump #2 (total **2 active pumps**) |
-| P4-06 | **Server Upgrade, PoE Switch & UPS** | `16 GB RAM / 512 GB NVMe` server upgrade + 8-port Gigabit PoE switch + `600 VA` UPS | 1 | 24,000 | 24,000 | Handles 20-node twin + Unity WS stream |
-| P4-07 | **3D Holographic Table Bridge Kit** | Dedicated low-latency LAN router/switch link + calibration markers for Unity/Unreal PC | 1 | 6,500 | 6,500 | Bridges existing AMTRON 3D table to Go API |
-| P4-08 | **Campus Civil Mounting & Conduits** | Heavy SS clamps, anchor bolts, junction boxes, UV conduits & commissioning across 17 new sites | 1 | 18,200 | 18,200 | Field civil & electrical installation |
-| P4-09 | **Year-1 SMS & WhatsApp Alert Credits** | MSG91 (`10,000` SMS pack) + WhatsApp Business API (Gupshup/Meta templates) + Cloud DNS/Mirror | 1 | 12,000 | 12,000 | Enables Phase 4 SMS + WhatsApp escalation |
-| | **Phase 4 Net-New Total** | | | | **₹2,26,000** | *Grand Total (Phases 1–4): ₹2,79,100* |
+| P4-CF | **Phase 3 Active Assets (Carried Forward)** | Node #1 (`Dual`), Gateway #1, Pump #1, RPi 4 4GB Edge Server | 1 set | — | **0** | Already deployed on campus |
+| P4-01 | **Ultrasonic Side-Drain Nodes** | `ESP32` (₹420) + `Ra-08H`+Ant (₹948) + `JSN-SR04T` (₹105) + `DS18B20` (₹75) + `10W Solar/LiFePO4/CN3791` (₹1,900) + `3D ASA Case` (₹950) + `Stilling Well` (₹750) | 12 | 5,148 | 61,776 | Shallow campus roadside drains |
+| P4-02 | **Dual-Sensor Culvert/Sump Nodes** | Base node (`₹5,148`) + `HX710B` air dip-tube (`₹200` Robu) + `INA219` (`₹140` Robu) | 5 | 5,488 | 27,440 | Plus 1 carried = **6 active** critical culverts/sumps |
+| P4-03 | **Hot-Spare Complete Node Kits** | Pre-flashed spares (`1` Ultrasonic `₹5,148` + `1` Dual `₹5,488`, avg `₹5,318`) | 2 | 5,318 | 10,636 | Total campus inventory = **20** (`18 active + 2 spare`) |
+| P4-04 | **2nd 8-Ch LoRaWAN Gateway Kit** | `SenseCAP M2 SX1302` (*₹13,699* Robu) + rooftop mast, arrestor & PoE (*₹2,500*) | 1 | 16,199 | 16,199 | N+1 campus overlap (East + West roofs) |
+| P4-05 | **2nd Pump Smart Relay Panel** | `ESP32` + Opto-Relay + Float + `CJX2 25A` Contactor + MCB/Switch (matches P3-07) | 1 | 2,187 | 2,187 | Automates Sump #2 (total **2 active pumps**) |
+| P4-06 | **Server Storage, PoE Switch & UPS** | `256 GB NVMe SSD` + USB3 enclosure (*₹2,400*) + 8-pt Gigabit PoE Switch (*₹2,200*) + `600 VA` UPS (*₹2,400*) | 1 | 7,000 | 7,000 | Hardens P3 RPi 4 4GB (`<10% CPU` @ 1.3 msg/s) |
+| P4-07 | **3D Holographic Table LAN Bridge Kit** | Dedicated low-latency Gigabit switch/router link + calibration markers for Unity/Unreal PC | 1 | 2,200 | 2,200 | Bridges existing AMTRON 3D table to Go API |
+| P4-08 | **Campus Civil Mounting & Conduits** | Heavy SS clamps, anchor bolts, junction boxes, UV conduits across 17 new sites | 1 | 12,000 | 12,000 | Field civil & electrical installation |
+| P4-09 | **Year-1 SMS & WhatsApp Alert Credits** | MSG91 (`5,000` SMS ~₹1,500) + WhatsApp Business API utility messages (~₹3,500/yr) | 1 | 5,000 | 5,000 | Enables Phase 4 SMS + WhatsApp escalation |
+| | **Phase 4 Net-New Total** | | | | **₹1,44,438** | *Grand Total (Phases 1–4): ₹1,83,835* |
+
+> **Optional Heavy-Duty Sump Upgrade:** Replacing `HX710B` air-column dip tubes (`₹200`) with **DFRobot Gravity GL-136 SS316 submersible probes (`₹6,249` on Robocraze)** + **ADS1115 (`₹125` on Robu)** adds `₹6,174` per deep sump if direct sewage immersion is preferred over dip-tube isolation.
 
 ---
 
